@@ -50,3 +50,7 @@ Start in colab:  [![Open In Colab](https://colab.research.google.com/assets/cola
 - [Gemini API Documentation](https://ai.google.dev/gemini-api/docs)
 - [Python SDK Reference](https://ai.google.dev/gemini-api/docs/sdks/python)
 - [Model Context Protocol](https://modelcontextprotocol.io/)
+
+## Fork license
+
+Original contributions by dat-lequoc in this fork are licensed under [MITNC-1.0](LICENSE-MITNC).
